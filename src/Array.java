@@ -5,6 +5,7 @@ public class Array {
 		// TODO Auto-generated method stub
 
 		System.out.println("First Lab");
+		System.out.println("Second");
 	}
 
 }
